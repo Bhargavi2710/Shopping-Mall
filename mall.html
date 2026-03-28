@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Shopping Mall</title>
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+<body>
+
+<header>
+    <h1>🛍️ Shopping Mall</h1>
+    <p>Your one-stop shopping destination</p>
+</header>
+
+<section class="products">
+    <div class="product">
+        <img src="https://thebanyantee.com/cdn/shop/files/Black-T-shirt.jpg?v=1768129516&width=150" alt="Product">
+        <h3>T-Shirt</h3>
+        <p>₹499</p>
+        <button onclick="addToCart('T-Shirt', 499)">Add to Cart</button>
+    </div>
+
+    <div class="product">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS6scXupqKVHkvK1nxY1KFB1n1IR0q5IZJsMA&s150" alt="Product">
+        <h3>Shoes</h3>
+        <p>₹1999</p>
+        <button onclick="addToCart('Shoes', 1999)">Add to Cart</button>
+    </div>
+
+    <div class="product">
+        <img src="https://www.jaipurkurti.com/cdn/shop/products/JKPAT3809_other1.jpg?v=1757089546&width=150" alt="Product">
+        <h3>Kurti set</h3>
+        <p>₹2999</p>
+        <button onclick="addToCart('Kurti set', 2999)">Add to Cart</button>
+    </div>
+    <div class="product">
+       <img src="https://stylum.in/cdn/shop/files/BLUEKATHACORD_5_d1cd777b-b8f3-4488-aff3-b5c02fc9a98d.jpg?v=1747973925" alt="Product">
+        <h3>Cord set</h3>
+        <p>₹2499</p>
+        <button onclick="addToCart('Cord set', 2499)">Add to Cart</button>
+    </div>
+</section>
+<section class="cart">
+    <h2>🛒 Cart</h2>
+
+    <p>Total Items: <span id="cart-count">0</span></p>
+
+    <ul id="cart-items"></ul>
+
+    <p>Total Amount: ₹<span id="total">0</span></p>
+
+    <button onclick="buyNow()">Buy Now</button>
+</section>
+
+
+<script src="script.js"></script>
+</body>
+</html>
